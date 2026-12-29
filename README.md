@@ -1,9 +1,10 @@
-# Werwolf und SEEKNOX · Windows-Updates
+# Werwolf und SEEKNOX · Windows und Android
 
-Nur für bestehende Windows-Testinstallationen. Hier liegen öffentliche Änderungsdaten und digital signierte Versionslisten. Dieses Repository enthält weder den Spielquellcode noch die vollständigen Erstinstallationen.
+Öffentliche Änderungsdaten und signierte Versionslisten für bestehende Testinstallationen. Hier liegen weder die vollständigen Erstinstallationen noch der Projektquellcode.
 
-**Ab Version 03** im Hauptmenü **Nach Updates suchen** wählen. Alternativ SpielUpdate.exe im Spielordner starten. Für Updates ist kein GitHub-Konto erforderlich.
+Im Hauptmenü erscheint **Aktualisieren** automatisch, wenn die signierte Liste eine neuere Version für dein Spiel und deine Plattform bestätigt. Das gilt ab Windows 04 und Android 03. Erst nach Bestätigung werden Änderungsdaten heruntergeladen.
 
-**Version 02** benötigt einmalig SpielUpdate.exe aus dem privaten Downloadbereich. Lege die Datei direkt neben Werwolf.exe oder HideAndSeek.exe und starte sie.
+- Windows 03 hat noch den manuellen Suchbutton. Die Installation schließt das Spiel kurz.
+- Android 02 braucht einmalig die neue APK aus dem privaten Downloadbereich. Android fragt vor der Installation nach. Das Spiel danach wieder öffnen.
 
-Das Spiel schließt sich erst nach dem Download zur Installation. Anschließend kannst du es wieder starten. Die Dateien mit der Endung .patch oder .idx bitte nicht selbst entpacken. Die automatisch von GitHub erzeugten Archive enthalten nur den Inhalt dieses Update-Repositorys.
+Die Dateien mit der Endung .patch und .idx werden von den Spielen verarbeitet. Sie sind keine eigenständigen Installationsdateien.
